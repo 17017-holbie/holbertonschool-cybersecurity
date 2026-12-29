@@ -1,3 +1,1 @@
-student
-
-FLAG: 4cad68e69837a93165e7f4f71a0dc0eb
+4cad68e69837a93165e7f4f71a0dc0eb
